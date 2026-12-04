@@ -1,0 +1,95 @@
+panel,model,organization,public_date,score
+anthropic_metr12_historical_2026-10-30,Claude 3 Opus,Anthropic,2024-03-04,126.89
+anthropic_metr12_historical_2026-10-30,Claude 3.5 Sonnet,Anthropic,2024-06-20,130.0
+anthropic_metr12_historical_2026-10-30,Claude 3.5 Sonnet (October 2024),Anthropic,2024-10-22,133.44
+anthropic_metr12_historical_2026-10-30,Claude 3.7 Sonnet,Anthropic,2025-02-24,141.05
+anthropic_metr12_historical_2026-10-30,Claude Opus 4,Anthropic,2025-05-22,142.55
+anthropic_metr12_historical_2026-10-30,Claude Sonnet 4.5,Anthropic,2025-09-29,146.78
+anthropic_metr12_historical_2026-10-30,Claude Opus 4.5,Anthropic,2025-11-24,150.15
+anthropic_metr12_historical_2026-10-30,Claude Opus 4.6,Anthropic,2026-02-05,155.68
+anthropic_metr12_historical_2026-10-30,Claude Fable 5,Anthropic,2026-06-09,163.12
+anthropic_metr12_historical_2026-10-30,Claude Opus 5,Anthropic,2026-07-24,163.83
+anthropic_metr12_historical_2026-10-30,Claude Fable 5.1,Anthropic,2026-09-01,166.19
+anthropic_metr12_historical_2026-10-30,Claude Opus 5.5,Anthropic,2026-09-22,168.64
+anthropic_metr12_current_2026-11-07,Claude 3 Opus,Anthropic,2024-03-04,125.63
+anthropic_metr12_current_2026-11-07,Claude 3.5 Sonnet,Anthropic,2024-06-20,130.0
+anthropic_metr12_current_2026-11-07,Claude 3.5 Sonnet (October 2024),Anthropic,2024-10-22,133.42
+anthropic_metr12_current_2026-11-07,Claude 3.7 Sonnet,Anthropic,2025-02-24,140.99
+anthropic_metr12_current_2026-11-07,Claude Opus 4,Anthropic,2025-05-22,142.83
+anthropic_metr12_current_2026-11-07,Claude Sonnet 4.5,Anthropic,2025-09-29,147.56
+anthropic_metr12_current_2026-11-07,Claude Opus 4.5,Anthropic,2025-11-24,151.82
+anthropic_metr12_current_2026-11-07,Claude Opus 4.6,Anthropic,2026-02-05,156.3
+anthropic_metr12_current_2026-11-07,Claude Fable 5,Anthropic,2026-06-09,164.19
+anthropic_metr12_current_2026-11-07,Claude Opus 5,Anthropic,2026-07-24,164.45
+anthropic_metr12_current_2026-11-07,Claude Fable 5.1,Anthropic,2026-09-01,166.9
+anthropic_metr12_current_2026-11-07,Claude Opus 5.5,Anthropic,2026-09-22,168.36
+openai_world12_current_2026-11-07,GPT-4 Turbo (Apr 2024),OpenAI,2024-04-09,125.84
+openai_world12_current_2026-11-07,GPT-4o (May 2024),OpenAI,2024-05-13,128.23
+openai_world12_current_2026-11-07,o1-mini,OpenAI,2024-09-12,135.39
+openai_world12_current_2026-11-07,o1,OpenAI,2024-12-17,141.16
+openai_world12_current_2026-11-07,o3,OpenAI,2025-04-16,146.99
+openai_world12_current_2026-11-07,o3-pro,OpenAI,2025-06-10,147.41
+openai_world12_current_2026-11-07,GPT-5,OpenAI,2025-08-07,150.0
+openai_world12_current_2026-11-07,GPT-5 Pro,OpenAI,2025-10-06,151.15
+openai_world12_current_2026-11-07,GPT-5.2 Pro,OpenAI,2025-12-11,157.22
+openai_world12_current_2026-11-07,GPT-5.4 Pro,OpenAI,2026-03-05,160.21
+openai_world12_current_2026-11-07,GPT-5.5 Pro,OpenAI,2026-04-24,162.67
+openai_world12_current_2026-11-07,GPT-6 Astra,OpenAI,2026-09-03,169.07
+world_all18_current_2026-11-07,Claude 3 Opus,Anthropic,2024-03-04,125.63
+world_all18_current_2026-11-07,GPT-4 Turbo (Apr 2024),OpenAI,2024-04-09,125.84
+world_all18_current_2026-11-07,GPT-4o (May 2024),OpenAI,2024-05-13,128.23
+world_all18_current_2026-11-07,Claude 3.5 Sonnet,Anthropic,2024-06-20,130.0
+world_all18_current_2026-11-07,o1-mini,OpenAI,2024-09-12,135.39
+world_all18_current_2026-11-07,o1,OpenAI,2024-12-17,141.16
+world_all18_current_2026-11-07,Gemini 2.5 Pro (Mar 2025),Google DeepMind,2025-03-31,143.9
+world_all18_current_2026-11-07,o3,OpenAI,2025-04-16,146.99
+world_all18_current_2026-11-07,o3-pro,OpenAI,2025-06-10,147.41
+world_all18_current_2026-11-07,GPT-5,OpenAI,2025-08-07,150.0
+world_all18_current_2026-11-07,GPT-5 Pro,OpenAI,2025-10-06,151.15
+world_all18_current_2026-11-07,Gemini 3 Pro,Google DeepMind,2025-11-18,152.88
+world_all18_current_2026-11-07,GPT-5.2 Pro,OpenAI,2025-12-11,157.22
+world_all18_current_2026-11-07,GPT-5.4 Pro,OpenAI,2026-03-05,160.21
+world_all18_current_2026-11-07,GPT-5.5 Pro,OpenAI,2026-04-24,162.67
+world_all18_current_2026-11-07,Claude Opus 5,Anthropic,2026-07-24,164.45
+world_all18_current_2026-11-07,Claude Fable 5.1,Anthropic,2026-09-01,166.9
+world_all18_current_2026-11-07,GPT-6 Astra,OpenAI,2026-09-03,169.07
+world_anthropic_openai16_current_2026-11-07,Claude 3 Opus,Anthropic,2024-03-04,125.63
+world_anthropic_openai16_current_2026-11-07,GPT-4 Turbo (Apr 2024),OpenAI,2024-04-09,125.84
+world_anthropic_openai16_current_2026-11-07,GPT-4o (May 2024),OpenAI,2024-05-13,128.23
+world_anthropic_openai16_current_2026-11-07,Claude 3.5 Sonnet,Anthropic,2024-06-20,130.0
+world_anthropic_openai16_current_2026-11-07,o1-mini,OpenAI,2024-09-12,135.39
+world_anthropic_openai16_current_2026-11-07,o1,OpenAI,2024-12-17,141.16
+world_anthropic_openai16_current_2026-11-07,o3,OpenAI,2025-04-16,146.99
+world_anthropic_openai16_current_2026-11-07,o3-pro,OpenAI,2025-06-10,147.41
+world_anthropic_openai16_current_2026-11-07,GPT-5,OpenAI,2025-08-07,150.0
+world_anthropic_openai16_current_2026-11-07,GPT-5 Pro,OpenAI,2025-10-06,151.15
+world_anthropic_openai16_current_2026-11-07,GPT-5.2 Pro,OpenAI,2025-12-11,157.22
+world_anthropic_openai16_current_2026-11-07,GPT-5.4 Pro,OpenAI,2026-03-05,160.21
+world_anthropic_openai16_current_2026-11-07,GPT-5.5 Pro,OpenAI,2026-04-24,162.67
+world_anthropic_openai16_current_2026-11-07,Claude Opus 5,Anthropic,2026-07-24,164.45
+world_anthropic_openai16_current_2026-11-07,Claude Fable 5.1,Anthropic,2026-09-01,166.9
+world_anthropic_openai16_current_2026-11-07,GPT-6 Astra,OpenAI,2026-09-03,169.07
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude 3 Opus,Anthropic,2024-03-04,125.63
+union_anthropic_metr12_openai_world12_current_2026-11-07,GPT-4 Turbo (Apr 2024),OpenAI,2024-04-09,125.84
+union_anthropic_metr12_openai_world12_current_2026-11-07,GPT-4o (May 2024),OpenAI,2024-05-13,128.23
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude 3.5 Sonnet,Anthropic,2024-06-20,130.0
+union_anthropic_metr12_openai_world12_current_2026-11-07,o1-mini,OpenAI,2024-09-12,135.39
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude 3.5 Sonnet (October 2024),Anthropic,2024-10-22,133.42
+union_anthropic_metr12_openai_world12_current_2026-11-07,o1,OpenAI,2024-12-17,141.16
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude 3.7 Sonnet,Anthropic,2025-02-24,140.99
+union_anthropic_metr12_openai_world12_current_2026-11-07,o3,OpenAI,2025-04-16,146.99
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude Opus 4,Anthropic,2025-05-22,142.83
+union_anthropic_metr12_openai_world12_current_2026-11-07,o3-pro,OpenAI,2025-06-10,147.41
+union_anthropic_metr12_openai_world12_current_2026-11-07,GPT-5,OpenAI,2025-08-07,150.0
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude Sonnet 4.5,Anthropic,2025-09-29,147.56
+union_anthropic_metr12_openai_world12_current_2026-11-07,GPT-5 Pro,OpenAI,2025-10-06,151.15
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude Opus 4.5,Anthropic,2025-11-24,151.82
+union_anthropic_metr12_openai_world12_current_2026-11-07,GPT-5.2 Pro,OpenAI,2025-12-11,157.22
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude Opus 4.6,Anthropic,2026-02-05,156.3
+union_anthropic_metr12_openai_world12_current_2026-11-07,GPT-5.4 Pro,OpenAI,2026-03-05,160.21
+union_anthropic_metr12_openai_world12_current_2026-11-07,GPT-5.5 Pro,OpenAI,2026-04-24,162.67
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude Fable 5,Anthropic,2026-06-09,164.19
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude Opus 5,Anthropic,2026-07-24,164.45
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude Fable 5.1,Anthropic,2026-09-01,166.9
+union_anthropic_metr12_openai_world12_current_2026-11-07,GPT-6 Astra,OpenAI,2026-09-03,169.07
+union_anthropic_metr12_openai_world12_current_2026-11-07,Claude Opus 5.5,Anthropic,2026-09-22,168.36

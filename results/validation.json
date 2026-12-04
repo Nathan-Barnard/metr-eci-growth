@@ -1,0 +1,9 @@
+{
+  "hashed_inputs": 6,
+  "historical_tables": "Three Anthropic samples reproduce.",
+  "structural_reweighting": "Saved marginal likelihoods reproduce the recovered table.",
+  "sde_transition_checks": "Integrated clock, zero-rate limit, joint-level equivalence and simulated covariance pass.",
+  "sde_evidence_check": "Both November Bayes factors agree with independent SciPy quadrature within numerical uncertainty.",
+  "notebook": "All code cells executed without errors; notebook schema and Python modules validate.",
+  "figures": 8
+}

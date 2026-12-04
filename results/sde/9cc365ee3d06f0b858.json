@@ -1,0 +1,13 @@
+{
+  "data_sha256": "2a01cbbdb89a4ba4c4ce335755bdd02d2eeb36000eaf5375a6f78f5dad3bb10c",
+  "code_sha256": "8c00740c1d227dd72fd861a28fc9e539e9f9b416df5a0195779d762c0906749d",
+  "noise": "clock",
+  "curved": true,
+  "seed": 20261204,
+  "nlive": 800,
+  "dlogz": 0.025,
+  "rho_scale": 0.6931471805599453,
+  "pace_scale": 30.0,
+  "diffusion_scale": 10.0,
+  "dynesty": "3.2.0"
+}

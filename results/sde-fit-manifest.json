@@ -1,0 +1,13 @@
+{
+  "analysis/sde.py": "8c00740c1d227dd72fd861a28fc9e539e9f9b416df5a0195779d762c0906749d",
+  "data/frontier-releases.csv": "2125447d4afbb99b0d4eb1f1ce30cee65d63da9b9461d35e5a1288b595daa1df",
+  "results/sde-comparisons.csv": "d0628a0be1e59336d03c65ef3ddde5aa16634428d9304c402e5144219efa9d53",
+  "results/sde/november-clock-signed.npz": "1c56c2331573092c875334818594dc50d99e24f261ed513076fdc1f818925a35",
+  "results/sde/november-constant-linear.npz": "95909e957020b035a87ab2fc122ed42cb24a033e3d3a3ab4cb9f0265269fe3b7",
+  "results/sde/november-constant-signed.npz": "4fd803127c2114c0f1cd08227a8dac1a0a3942da5a7e032b28e103ffd066abed",
+  "results/sde/november-clock-linear.npz": "95909e957020b035a87ab2fc122ed42cb24a033e3d3a3ab4cb9f0265269fe3b7",
+  "results/sde/october-clock-signed.npz": "b03b1568c9fd713a41d646f6e965e3b4048f9ef076059d2fe81154d38ee35ed5",
+  "results/sde/october-constant-linear.npz": "3579a4bdac599a9e3b9c672e18e5b1b470b0d5e80dbb8f7f015631c6f584a7fd",
+  "results/sde/october-clock-linear.npz": "3579a4bdac599a9e3b9c672e18e5b1b470b0d5e80dbb8f7f015631c6f584a7fd",
+  "results/sde/october-constant-signed.npz": "4557a14b2be83be97c0fdc7997bfe1ea350cbe97d80487a5a9de77e241ad576f"
+}
