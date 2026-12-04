@@ -57,19 +57,49 @@ checks['sde_transition_checks']='Integrated clock, zero-rate limit, joint-level 
 # Independent, standard-library evidence calculation agrees within Monte Carlo error.
 fits=pd.read_csv(ROOT/'results/sde-comparisons.csv')
 for record in json.loads((ROOT/'results/sde-quadrature-check.json').read_text()):
-    row=fits[(fits.vintage=='november')&(fits.noise==record['noise'])].iloc[0]
+    row=fits[(fits.vintage==record.get('vintage','november'))&(fits.noise==record['noise'])].iloc[0]
     difference=abs(np.log(row.BF_accel_linear/record['BF_accel_linear']))
     assert difference < 3*np.hypot(row.logBF_signed_error,record['logBF_relative_se'])
-checks['sde_evidence_check']='Both November Bayes factors agree with independent SciPy quadrature within numerical uncertainty.'
+checks['sde_evidence_check']='Public ECI and METR AECI Bayes factors agree with independent SciPy quadrature within numerical uncertainty.'
+
+
+# The chart supplies 16 distinct frontier snapshots on an internal-availability clock.
+chart=data['metr']
+assert len(chart)==16 and chart.release.is_monotonic_increasing
+assert chart.kind.value_counts().to_dict()=={'Anthropic public':9,'Anthropic internal':7}
+assert not chart[['release','eci']].isna().any().any()
+t=(chart.day.to_numpy()-(pd.Timestamp('2025-10-07')-pd.Timestamp('2025-01-01')).days)/365.25
+coef=np.linalg.lstsq(np.column_stack([np.ones(len(t)),t,np.maximum(t,0)]),chart.eci,rcond=None)[0]
+np.testing.assert_allclose((coef[1]+coef[2])/coef[1],1.9057990325993477,rtol=1e-10)
+checks['metr_chart']='16 extracted frontier markers reproduce the printed 1.90 slope ratio to chart precision.'
+precision=json.loads((ROOT/'results/chart-precision.json').read_text())
+assert precision['minimum_ESS']['min']>1000
+checks['chart_precision']=precision
+
+# Algebra linking Jones idea production, AI assistance and the ECI mapping.
+for theta in [.6,1.,1.4]:
+    phi=.4; lam=.7; psi=(theta-phi)/lam
+    delta=.03; A0=2.; X=3.; kappa=.8; E0=100.
+    for E in [99.,100.,101.]:
+        A=A0*np.exp(kappa*(E-E0)); R=X*(A/A0)**psi
+        e_from_jones=delta*R**lam*A**phi/(kappa*A)
+        e_from_mapping=delta*A0**(phi-1)/kappa*X**lam*np.exp(kappa*(theta-1)*(E-E0))
+        np.testing.assert_allclose(e_from_jones,e_from_mapping,rtol=1e-12)
+checks['jones_mapping']='The ECI expression agrees with the Jones law after substituting the AI research multiplier.'
 
 nb=nbformat.read(ROOT/'metr_eci_growth.ipynb',as_version=4); nbformat.validate(nb)
 for cell in nb.cells:
     if cell.cell_type=='code':
         assert cell.execution_count is not None
         assert not any(o.output_type=='error' for o in cell.outputs)
-for path in (ROOT/'analysis').glob('*.py'): ast.parse(path.read_text())
+for folder in ['analysis','scripts']:
+    for path in (ROOT/folder).glob('*.py'): ast.parse(path.read_text())
+prose='\n'.join(c.source for c in nb.cells if c.cell_type=='markdown')
+for removed in ['Prepared 4 December', 'Interpretation limits', '30.2%', 'Reading route', 'historical discussion']:
+    assert removed not in prose
+assert 'Jones model' in prose and 'METR' in prose
 checks['notebook']='All code cells executed without errors; notebook schema and Python modules validate.'
 checks['figures']=len(list((ROOT/'figures').glob('*.png')))
-assert checks['figures']==8
+assert checks['figures']==9
 (ROOT/'results/validation.json').write_text(json.dumps(checks,indent=2)+'\n')
 print(json.dumps(checks,indent=2))

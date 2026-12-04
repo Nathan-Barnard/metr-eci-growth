@@ -1,0 +1,103 @@
+{
+  "source_url": "https://metr.org/assets/images/ai-rd-acceleration-assessment/aeci-main.png",
+  "source_sha256": "3ebd60290a782ac8be636f9d80b90e4891568933a639670ebcb8daab6c984283",
+  "calibration": {
+    "count": 16,
+    "x_ticks_2025_2026": [
+      649.5,
+      1228.5
+    ],
+    "y_tick_pixels": [
+      381.5,
+      508.5,
+      636.5,
+      763.5,
+      891.5,
+      1019.5,
+      1146.5,
+      1274.5
+    ],
+    "y_tick_values": [
+      190,
+      180,
+      170,
+      160,
+      150,
+      140,
+      130,
+      120
+    ],
+    "pre_slope_per_year": 15.38259285985805,
+    "post_slope_per_year": 29.316130591187104,
+    "slope_ratio": 1.9057990325993477,
+    "grid_comparison": [
+      {
+        "date_error_days": -0.6478077772243864,
+        "score_error": -0.002661268051539878
+      },
+      {
+        "date_error_days": -0.6646583280583513,
+        "score_error": -0.07312141199747657
+      },
+      {
+        "date_error_days": -0.4913004093643707,
+        "score_error": -0.045586973911042605
+      },
+      {
+        "date_error_days": 0.8409815727474879,
+        "score_error": -0.01816549519631394
+      },
+      {
+        "date_error_days": 0.236562081870062,
+        "score_error": 0.009720098627326479
+      },
+      {
+        "date_error_days": 0.9361757823637049,
+        "score_error": 0.028177424674055374
+      },
+      {
+        "date_error_days": 1.5868075930496275,
+        "score_error": -0.008219347720739734
+      },
+      {
+        "date_error_days": 1.4524854735474833,
+        "score_error": 0.05713226796297022
+      },
+      {
+        "date_error_days": 2.0117088286093576,
+        "score_error": 0.031908539413393555
+      },
+      {
+        "date_error_days": 1.2880336320065453,
+        "score_error": 0.06924899614111268
+      },
+      {
+        "date_error_days": 1.1127430357468029,
+        "score_error": 0.018160162163411542
+      },
+      {
+        "date_error_days": 2.4956241135433856,
+        "score_error": 0.09357985671027791
+      },
+      {
+        "date_error_days": 3.0415457464805513,
+        "score_error": 0.07189426538457155
+      },
+      {
+        "date_error_days": 2.0655801996859964,
+        "score_error": 0.08155290106245161
+      },
+      {
+        "date_error_days": 2.4595875241291196,
+        "score_error": 0.046403209647564836
+      },
+      {
+        "date_error_days": 1.902697448759568,
+        "score_error": 0.05355329272251197
+      }
+    ]
+  },
+  "reported_slope_ratio": 1.9,
+  "break_date": "2025-10-07",
+  "description": "Filled frontier markers; dates indicate internal availability, not public release. Coordinates are approximate chart readings."
+}

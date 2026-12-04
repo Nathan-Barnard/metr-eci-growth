@@ -1,0 +1,24 @@
+{
+  "BF_accel_linear": {
+    "min": 0.6029556350530506,
+    "max": 4.034134531521281
+  },
+  "P_accel_pair": {
+    "min": 0.37615241611667904,
+    "max": 0.8013561231352697
+  },
+  "p_one_sided": {
+    "min": 0.005416106147361556,
+    "max": 0.442128678806003
+  },
+  "minimum_ESS": {
+    "min": 5074.242949199024,
+    "max": 40530.32233525883
+  },
+  "fit_sha256": "32d7fad86912725576c461d4362d30111f444ce0cf0fd09211affdd82da04a82",
+  "script_sha256": "b4feb8890fc6c3466b8e2a9194e98bd00c57dfd8ca3d7187b3dae0a2c44091c3",
+  "replicates": 64,
+  "pixel_half_width": 2,
+  "day_half_width": 1.2607944732297063,
+  "score_half_width": 0.1567455195979432
+}

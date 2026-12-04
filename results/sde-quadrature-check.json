@@ -1,5 +1,6 @@
 [
   {
+    "vintage": "november",
     "noise": "clock",
     "BF_accel_linear": 0.40819725873970314,
     "logBF_relative_se": 0.0010105435953539502,
@@ -19,6 +20,7 @@
     }
   },
   {
+    "vintage": "november",
     "noise": "constant",
     "BF_accel_linear": 0.40985516651044346,
     "logBF_relative_se": 0.00091071066299893,
@@ -34,6 +36,46 @@
       "-1": {
         "logz": -23.77000811742095,
         "relative_se": 0.0017728106270213243
+      }
+    }
+  },
+  {
+    "vintage": "metr",
+    "noise": "clock",
+    "BF_accel_linear": 1.0446158268938357,
+    "logBF_relative_se": 0.00047498894875352987,
+    "integrals": {
+      "0": {
+        "logz": -34.873283415123126,
+        "relative_se": 6.929088007538703e-05
+      },
+      "1": {
+        "logz": -34.829634227065405,
+        "relative_se": 0.00046990773070504144
+      },
+      "-1": {
+        "logz": -35.76840216504049,
+        "relative_se": 0.0004610082658755694
+      }
+    }
+  },
+  {
+    "vintage": "metr",
+    "noise": "constant",
+    "BF_accel_linear": 0.6482437987251979,
+    "logBF_relative_se": 0.00027320608087677697,
+    "integrals": {
+      "0": {
+        "logz": -34.873283415123126,
+        "relative_se": 6.929088007538703e-05
+      },
+      "1": {
+        "logz": -35.30677183591011,
+        "relative_se": 0.0002642732233246992
+      },
+      "-1": {
+        "logz": -35.124319287600436,
+        "relative_se": 0.00043498204109142404
       }
     }
   }

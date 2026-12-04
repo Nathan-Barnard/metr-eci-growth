@@ -4,5 +4,7 @@
   "reference-bayesian-comparisons.csv": "769918c5fd7e4fab06bebdfb5e8584e62c933ae3a7bba20ce96b6de392ae9234",
   "reference-frequentist-comparisons.csv": "6e28b4f22d4811c54c946cbdf084863d102625abcbdca8998aafb603d5e813be",
   "reference-recovered-frontier-table.csv": "515bff3e04fc2209367fe7955dd5188a28af37e431211ad1d3b1ad34dd44872e",
-  "structural-evidence.json": "b63fa1a655c14f537944ea278c7b66213da52113745a81b76fe221b4c98a7a26"
+  "structural-evidence.json": "b63fa1a655c14f537944ea278c7b66213da52113745a81b76fe221b4c98a7a26",
+  "metr-chart-points.csv": "1ee2070603a3b9520febf7b330ade9996fc686e1affa2368fc74822a7867202d",
+  "metr-chart-calibration.json": "36a2ee1d2dbc4ba79b472817b18e504ff1e98098d7ee03e33cfb2a92f95fe762"
 }

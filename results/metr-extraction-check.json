@@ -1,0 +1,9 @@
+{
+  "points": 16,
+  "public": 9,
+  "internal": 7,
+  "pre_slope_per_year": 15.38259285985805,
+  "post_slope_per_year": 29.316130591187104,
+  "slope_ratio": 1.9057990325993477,
+  "source_sha256": "3ebd60290a782ac8be636f9d80b90e4891568933a639670ebcb8daab6c984283"
+}

@@ -30,10 +30,11 @@ def integral(data,noise,side,seed):
     return dict(logz=float(r.integral),relative_se=float(np.exp(r.standard_error-r.integral)))
 
 rows=[]
-for noise in ('clock','constant'):
-    fits={side:integral(samples()['november'],noise,side,926+side) for side in (0,1,-1)}
-    logs=np.array([fits[side]['logz'] for side in (0,1,-1)])
-    bf=np.exp(logs[1]-logs[0]); se=np.hypot(fits[1]['relative_se'],fits[0]['relative_se'])
-    row=dict(noise=noise,BF_accel_linear=float(bf),logBF_relative_se=float(se),integrals=fits)
-    rows.append(row); print(row,flush=True)
+for vintage in ('november','metr'):
+    for noise in ('clock','constant'):
+        fits={side:integral(samples()[vintage],noise,side,926+side) for side in (0,1,-1)}
+        logs=np.array([fits[side]['logz'] for side in (0,1,-1)])
+        bf=np.exp(logs[1]-logs[0]); se=np.hypot(fits[1]['relative_se'],fits[0]['relative_se'])
+        row=dict(vintage=vintage,noise=noise,BF_accel_linear=float(bf),logBF_relative_se=float(se),integrals=fits)
+        rows.append(row); print(row,flush=True)
 (ROOT/'results/sde-quadrature-check.json').write_text(json.dumps(rows,indent=2)+'\n')

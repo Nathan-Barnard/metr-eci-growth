@@ -18,17 +18,18 @@ def one(job):
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument('--workers',type=int,default=2); args=parser.parse_args()
     jobs=[]
-    for vintage in ('november','october'):
+    for vintage in ('november','october','metr'):
+        nlive=4000 if vintage=='metr' else 800
         for seed in (20261204,20261205):
-            jobs.append((vintage,'constant',False,seed,800))
-            for noise in ('clock','constant'): jobs.append((vintage,noise,True,seed,800))
+            jobs.append((vintage,'constant',False,seed,nlive))
+            for noise in ('clock','constant'): jobs.append((vintage,noise,True,seed,nlive))
     completed={}
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
         for job,out in (f.result() for f in as_completed([pool.submit(one,j) for j in jobs])):
             completed[job]=out
             print(job,'logZ',float(out['logz']),'error',float(out['logzerr']),'ESS',float(out['ess']),flush=True)
     rows=[]; diagnostics=[]
-    for vintage in ('november','october'):
+    for vintage in ('november','october','metr'):
         null=combine_runs([completed[j] for j in jobs if j[0]==vintage and not j[2]])
         for noise in ('clock','constant'):
             alt=combine_runs([completed[j] for j in jobs if j[0]==vintage and j[1]==noise and j[2]])
@@ -44,7 +45,7 @@ def main():
                 null_ess=null['ess'],curved_ess=alt['ess'],logBF_error=result['logBF_signed_error']))
     pd.DataFrame(rows).to_csv(ROOT/'results/sde-comparisons.csv',index=False)
     (ROOT/'results/sde-diagnostics.json').write_text(json.dumps(diagnostics,indent=2)+'\n')
-    targets=[ROOT/'analysis/sde.py',ROOT/'data/frontier-releases.csv',ROOT/'results/sde-comparisons.csv']+list((ROOT/'results/sde').glob('november-*.npz'))+list((ROOT/'results/sde').glob('october-*.npz'))
+    targets=[ROOT/'analysis/sde.py',ROOT/'data/frontier-releases.csv',ROOT/'data/metr-chart-points.csv',ROOT/'results/sde-comparisons.csv']+list((ROOT/'results/sde').glob('november-*.npz'))+list((ROOT/'results/sde').glob('october-*.npz'))+list((ROOT/'results/sde').glob('metr-*.npz'))
     manifest={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in targets}
     (ROOT/'results/sde-fit-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     print(pd.DataFrame(rows)[['vintage','noise','BF_accel_linear','P_accel_pair','P_accel','p_one_sided']].to_string(index=False))
